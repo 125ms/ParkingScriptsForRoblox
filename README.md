@@ -35,7 +35,6 @@ Es el **núcleo de procesamiento (CPU)** del sistema.
 
 
 
-[Image of star network topology diagram]
 
 
 ---
